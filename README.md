@@ -46,7 +46,7 @@ $ zig-out/bin/papertoy /path/to/shader.glsl
 > being worked on.
 
 Options:
-- `--output <id>`: Render to this Wayland output index (default: `0`)
+- `--output <name>`: Render to this Wayland output name (default: first available output)
 - `--frame-rate <fps>`: Limit the frame rate of the shader (default: output refresh rate)
 - `--resolution <WxH>`: Limit the resolution the shader is rendered at (default: output native resolution)
 
